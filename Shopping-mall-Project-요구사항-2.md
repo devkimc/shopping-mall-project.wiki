@@ -107,7 +107,7 @@
 ## 화면 정의서
 ![](https://github.com/kws60000/shopping-mall-project/blob/master/1.PNG)
 
-https://github.com/kws60000/shopping-mall-project/blob/master/2.PNG
+![](https://github.com/kws60000/shopping-mall-project/blob/master/2.PNG)
 
 ## 마일스톤
 
